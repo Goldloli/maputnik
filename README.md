@@ -2,7 +2,7 @@
 
 Captured in Chromium, English, 900px high, with the same repository rectangles style and device scale 1.
 
-Before: e56c9de21eef2ba86d19a322170751a87ab0ada0. After: 3a50fd0dd5d5b21963ce1672862668cdd8aed82a.
+Before: 253b58446254c6ca9dc92e4d810cef864972872c. After: 8eda368c28795f11eb8cf1d5e8bdd149a675fc7e.
 
 | Width | Before | After | Open overflow menu |
 | --- | --- | --- | --- |
